@@ -1,0 +1,9 @@
+{
+  "last_success_utc": "2026-12-09T14:12:24Z",
+  "consecutive_failures": 311,
+  "status": "degraded",
+  "last_attempt_utc": "2026-12-12T20:49:40Z",
+  "last_notes": "gacc_sections EMPTY \u2014 page 2-4 narrative parser matched no sections",
+  "cadence_minutes": 15,
+  "last_failure_utc": "2026-12-12T20:49:40Z"
+}
