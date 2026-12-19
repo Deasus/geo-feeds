@@ -1,0 +1,670 @@
+{
+  "summary": {
+    "report_date_human": "Friday December 18, 2026",
+    "report_time": "0730 MDT",
+    "national_preparedness_level": 1,
+    "initial_attack_activity": "Light (11 fires)",
+    "new_large_incidents": 0,
+    "large_fires_contained": 0,
+    "uncontained_large_fires": 1,
+    "cimts_committed": 0,
+    "nimos_committed": 0
+  },
+  "resource_summary": [
+    {
+      "gacc": "AICC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "NWCC",
+      "pl": 1,
+      "incidents": 4,
+      "cumulative_acres": 112353,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 4,
+      "change_in_personnel": 3
+    },
+    {
+      "gacc": "ONCC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "OSCC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "NRCC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "GBCC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "SWCC",
+      "pl": 1,
+      "incidents": 1,
+      "cumulative_acres": 908,
+      "crews": 0,
+      "engines": 4,
+      "helicopters": 0,
+      "total_personnel": 15,
+      "change_in_personnel": -27
+    },
+    {
+      "gacc": "RMCC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "EACC",
+      "pl": 1,
+      "incidents": 0,
+      "cumulative_acres": 0,
+      "crews": 0,
+      "engines": 0,
+      "helicopters": 0,
+      "total_personnel": 0,
+      "change_in_personnel": 0
+    },
+    {
+      "gacc": "SACC",
+      "pl": 1,
+      "incidents": 2,
+      "cumulative_acres": 2362,
+      "crews": 1,
+      "engines": 6,
+      "helicopters": 1,
+      "total_personnel": 49,
+      "change_in_personnel": -24
+    },
+    {
+      "gacc": "Total",
+      "pl": null,
+      "incidents": 7,
+      "cumulative_acres": 115623,
+      "crews": 1,
+      "engines": 10,
+      "helicopters": 1,
+      "total_personnel": 68,
+      "change_in_personnel": -48
+    }
+  ],
+  "gacc_sections": [
+    {
+      "gacc": "SWCC",
+      "area": "Southwest Area",
+      "preparedness_level": 1,
+      "new_fires": 4,
+      "new_large_incidents": 0,
+      "uncontained_large_fires": 1,
+      "narrative": "Marsh 2, Colorado River District, BLM. Seventeen miles north of Yuma, AZ. Brush and timber. Minimal fire behavior with creeping. Road closures in effect.",
+      "large_fires": [
+        {
+          "name": "Marsh 2",
+          "unit": "AZ-CRD",
+          "acres": 908,
+          "acres_change": 0,
+          "pct": 75,
+          "ctn_or_comp": "Ctn",
+          "est_date": "12/20",
+          "personnel": 15,
+          "personnel_change": -27,
+          "crews": 0,
+          "engines": 4,
+          "helicopters": 0,
+          "structures_lost": 0,
+          "cost_to_date_usd": 163000,
+          "origin_owner": "BLM",
+          "is_new": false
+        }
+      ]
+    }
+  ],
+  "large_fires_by_gacc": {
+    "SWCC": [
+      {
+        "name": "Marsh 2",
+        "unit": "AZ-CRD",
+        "acres": 908,
+        "acres_change": 0,
+        "pct": 75,
+        "ctn_or_comp": "Ctn",
+        "est_date": "12/20",
+        "personnel": 15,
+        "personnel_change": -27,
+        "crews": 0,
+        "engines": 4,
+        "helicopters": 0,
+        "structures_lost": 0,
+        "cost_to_date_usd": 163000,
+        "origin_owner": "BLM",
+        "is_new": false
+      }
+    ]
+  },
+  "yesterday_by_protection": {
+    "by_area": [
+      {
+        "area": "Alaska",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Northwest",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Northern California",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 2,
+          "USFS": 0,
+          "TOTAL": 2
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Southern California",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 3,
+          "USFS": 0,
+          "TOTAL": 3
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Northern Rockies",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Great Basin",
+        "fires": {
+          "BIA": 0,
+          "BLM": 1,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 1
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Southwest",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 1,
+          "USFS": 3,
+          "TOTAL": 4
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 1,
+          "USFS": 0,
+          "TOTAL": 1
+        }
+      },
+      {
+        "area": "Rocky Mountain",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Eastern Area",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      },
+      {
+        "area": "Southern Area",
+        "fires": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 1,
+          "USFS": 0,
+          "TOTAL": 1
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 0,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 0,
+          "USFS": 0,
+          "TOTAL": 0
+        }
+      }
+    ],
+    "totals": {
+      "fires": {
+        "BIA": 0,
+        "BLM": 1,
+        "FWS": 0,
+        "NPS": 0,
+        "ST_OT": 7,
+        "USFS": 3,
+        "TOTAL": 11
+      },
+      "acres": {
+        "BIA": 0,
+        "BLM": 0,
+        "FWS": 0,
+        "NPS": 0,
+        "ST_OT": 1,
+        "USFS": 0,
+        "TOTAL": 1
+      }
+    }
+  },
+  "ytd_by_protection": {
+    "by_area": [
+      {
+        "area": "Alaska",
+        "fires": {
+          "BIA": 0,
+          "BLM": 149,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 231,
+          "USFS": 41,
+          "TOTAL": 421
+        },
+        "acres": {
+          "BIA": 0,
+          "BLM": 36761,
+          "FWS": 0,
+          "NPS": 0,
+          "ST_OT": 52184,
+          "USFS": 12,
+          "TOTAL": 88957
+        }
+      },
+      {
+        "area": "Northwest",
+        "fires": {
+          "BIA": 284,
+          "BLM": 316,
+          "FWS": 27,
+          "NPS": 53,
+          "ST_OT": 2019,
+          "USFS": 909,
+          "TOTAL": 3608
+        },
+        "acres": {
+          "BIA": 310556,
+          "BLM": 1978262,
+          "FWS": 34141,
+          "NPS": 19039,
+          "ST_OT": 566838,
+          "USFS": 519618,
+          "TOTAL": 3428454
+        }
+      },
+      {
+        "area": "Northern California",
+        "fires": {
+          "BIA": 62,
+          "BLM": 18,
+          "FWS": 2,
+          "NPS": 35,
+          "ST_OT": 2561,
+          "USFS": 438,
+          "TOTAL": 3116
+        },
+        "acres": {
+          "BIA": 7736,
+          "BLM": 70418,
+          "FWS": 5,
+          "NPS": 53,
+          "ST_OT": 20213,
+          "USFS": 8380,
+          "TOTAL": 106805
+        }
+      },
+      {
+        "area": "Southern California",
+        "fires": {
+          "BIA": 10,
+          "BLM": 87,
+          "FWS": 5,
+          "NPS": 46,
+          "ST_OT": 3647,
+          "USFS": 408,
+          "TOTAL": 4203
+        },
+        "acres": {
+          "BIA": 2,
+          "BLM": 9455,
+          "FWS": 4,
+          "NPS": 25604,
+          "ST_OT": 147163,
+          "USFS": 54356,
+          "TOTAL": 236583
+        }
+      },
+      {
+        "area": "Northern Rockies",
+        "fires": {
+          "BIA": 324,
+          "BLM": 115,
+          "FWS": 7,
+          "NPS": 4,
+          "ST_OT": 1554,
+          "USFS": 602,
+          "TOTAL": 2606
+        },
+        "acres": {
+          "BIA": 20854,
+          "BLM": 9462,
+          "FWS": 520,
+          "NPS": 6,
+          "ST_OT": 66695,
+          "USFS": 115473,
+          "TOTAL": 213010
+        }
+      },
+      {
+        "area": "Great Basin",
+        "fires": {
+          "BIA": 46,
+          "BLM": 1183,
+          "FWS": 3,
+          "NPS": 45,
+          "ST_OT": 1078,
+          "USFS": 542,
+          "TOTAL": 2897
+        },
+        "acres": {
+          "BIA": 3172,
+          "BLM": 1230035,
+          "FWS": 2,
+          "NPS": 784,
+          "ST_OT": 283315,
+          "USFS": 423283,
+          "TOTAL": 1940592
+        }
+      },
+      {
+        "area": "Southwest",
+        "fires": {
+          "BIA": 700,
+          "BLM": 224,
+          "FWS": 5,
+          "NPS": 30,
+          "ST_OT": 830,
+          "USFS": 1044,
+          "TOTAL": 2833
+        },
+        "acres": {
+          "BIA": 3645,
+          "BLM": 7331,
+          "FWS": 7131,
+          "NPS": 806,
+          "ST_OT": 84753,
+          "USFS": 113639,
+          "TOTAL": 217305
+        }
+      },
+      {
+        "area": "Rocky Mountain",
+        "fires": {
+          "BIA": 193,
+          "BLM": 511,
+          "FWS": 17,
+          "NPS": 34,
+          "ST_OT": 2115,
+          "USFS": 461,
+          "TOTAL": 3331
+        },
+        "acres": {
+          "BIA": 1685,
+          "BLM": 35905,
+          "FWS": 3964,
+          "NPS": 1411,
+          "ST_OT": 1330962,
+          "USFS": 211499,
+          "TOTAL": 1585426
+        }
+      },
+      {
+        "area": "Eastern Area",
+        "fires": {
+          "BIA": 223,
+          "BLM": 0,
+          "FWS": 33,
+          "NPS": 28,
+          "ST_OT": 10013,
+          "USFS": 444,
+          "TOTAL": 10741
+        },
+        "acres": {
+          "BIA": 1086,
+          "BLM": 0,
+          "FWS": 345,
+          "NPS": 75,
+          "ST_OT": 87602,
+          "USFS": 87395,
+          "TOTAL": 176503
+        }
+      },
+      {
+        "area": "Southern Area",
+        "fires": {
+          "BIA": 1207,
+          "BLM": 2,
+          "FWS": 144,
+          "NPS": 189,
+          "ST_OT": 40382,
+          "USFS": 953,
+          "TOTAL": 42877
+        },
+        "acres": {
+          "BIA": 88950,
+          "BLM": 72,
+          "FWS": 60937,
+          "NPS": 84149,
+          "ST_OT": 1295004,
+          "USFS": 91861,
+          "TOTAL": 1620974
+        }
+      }
+    ],
+    "totals": {
+      "fires": {
+        "BIA": 3049,
+        "BLM": 2605,
+        "FWS": 243,
+        "NPS": 464,
+        "ST_OT": 64430,
+        "USFS": 5842,
+        "TOTAL": 76633
+      },
+      "acres": {
+        "BIA": 437686,
+        "BLM": 3377701,
+        "FWS": 107049,
+        "NPS": 131927,
+        "ST_OT": 3934728,
+        "USFS": 1625517,
+        "TOTAL": 9614608
+      }
+    },
+    "ten_year_average": {
+      "fires": 58759,
+      "acres": 6917732
+    }
+  },
+  "predictive_services_discussion": "A cold front will move through the Northeast today, with scattered light snow showers focused on northern New York and New England and lake effect snow showers behind it for the Great Lakes. An atmospheric river will make landfall along the Northwest coast today, with heavy rain west of the Cascades and moderate precipitation spreading into the northern Rockies. Snow levels will average 3,000 to 5,000 feet, with heavy snow expected in the Washington Cascades and northern Rockies above these elevations. Dry conditions are expected across the southern two-thirds of the U.S. with temperatures slightly above normal in the West and slightly below normal in the Southeast. Very cold air will spread across western Alaska and the Interior, with light snow ending for the eastern Interior. Breezy trade winds will continue across Hawai’i with windward showers returning, especially overnight. National Predictive Services Outlook (7-Day Significant Fire Potential Outlook) National Weather Service, Storm Prediction Center: Fire Weather Outlook Map and discussion National Weather Service: Fire Weather Hazards Map National Weather Service, Weather Prediction Center: National Forecast Chart and Short Range Forecast Discussion 6 Minutes for Safety topics can be found here.",
+  "parse_warnings": [],
+  "generated_utc": "2026-12-19T11:54:09Z",
+  "source_url": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
+  "pdf_bytes": 140244,
+  "fetch": {
+    "fetched_utc": "2026-12-19T11:54:08Z",
+    "duration_seconds": 0.54
+  }
+}
