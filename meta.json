@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-19T11:36:00Z",
+  "total_points": 2221,
+  "stats": {
+    "max_pm25": 174.2,
+    "avg_pm25": 10.4,
+    "unhealthy_points": 70,
+    "hazardous_points": 3
+  },
+  "source": "Open-Meteo Air Quality API (air-quality-api.open-meteo.com)"
+}
