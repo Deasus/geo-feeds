@@ -1,0 +1,78 @@
+{
+  "generated_utc": "2026-12-22T16:39:13.233433Z",
+  "total_features": 30087,
+  "sources": [
+    {
+      "source": "epa_frs",
+      "generated": "2026-12-22T16:30:34.568501Z",
+      "count": 9834,
+      "naics_used": [
+        "324110",
+        "221112",
+        "331110",
+        "327310",
+        "562213"
+      ]
+    },
+    {
+      "source": "gvp_holocene",
+      "generated": "2026-12-22T16:30:36.730774Z",
+      "count": 1209
+    },
+    {
+      "source": "gibs_nuclear",
+      "generated": "2026-12-22T16:30:37.121484Z",
+      "count": 235
+    },
+    {
+      "source": "firms_self_mined_persistent",
+      "generated": "2026-12-22T16:30:37.189139Z",
+      "count": 2434,
+      "lookback_days": 90,
+      "sampled_commits": 65,
+      "algorithm": "0.0040\u00b0 grid quantization + \u22656 distinct-day threshold"
+    },
+    {
+      "source": "global_industrial",
+      "generated": "2026-12-22T16:30:53.000392Z",
+      "count": 13631,
+      "detail": {
+        "wri_gppd": {
+          "status": "fresh",
+          "count": 7480,
+          "generated_utc": "2026-12-22T16:30:53.000392Z"
+        },
+        "osm": {
+          "status": "fresh",
+          "count": 6151,
+          "generated_utc": "2026-12-22T16:30:53.000392Z"
+        }
+      }
+    },
+    {
+      "source": "nasa_static",
+      "generated": "2026-11-24T16:30:36.938919Z",
+      "year": 2025,
+      "countries": [
+        "United_States"
+      ],
+      "count": 2744,
+      "method": "FIRMS Static Thermal Anomalies method on NASA type-2 detections: 400 m grid, >= 5 detections in the year",
+      "attribution": "We acknowledge the use of data from NASA's Fire Information for Resource Management System (FIRMS) (https://earthdata.nasa.gov/firms), part of NASA's Earth Science Data and Information System (ESDIS).",
+      "licence": "NASA Earth Science Data and Information Policy: open, free of charge, no restriction on use"
+    },
+    {
+      "source": "natural_earth_land_10m",
+      "file": "data/land_10m.geojson",
+      "available": true
+    }
+  ],
+  "consumer": "firms feed/fetch_firms.py",
+  "buffer_defaults": {
+    "industrial": 500,
+    "volcano": 5000,
+    "nuclear": 500,
+    "persistent_other": 550,
+    "industrial_firms": 550
+  }
+}
