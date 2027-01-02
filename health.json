@@ -1,0 +1,9 @@
+{
+  "last_success_utc": "2027-01-02T14:27:30Z",
+  "consecutive_failures": 0,
+  "status": "ok",
+  "last_attempt_utc": "2027-01-02T14:27:30Z",
+  "last_notes": "parsed pl=1 large_fires=1",
+  "cadence_minutes": 15,
+  "last_failure_utc": "2026-12-30T14:06:42Z"
+}
